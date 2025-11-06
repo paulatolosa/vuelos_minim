@@ -6,6 +6,8 @@ public class Suitcase {
     String idUser;
     String flightId;
 
+    public Suitcase(){}
+
     public Suitcase(String idUser, String flightId) {
         this.idUser = idUser;
         this.flightId = flightId;

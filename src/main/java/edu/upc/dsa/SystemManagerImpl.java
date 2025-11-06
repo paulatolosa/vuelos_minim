@@ -161,7 +161,6 @@ public class SystemManagerImpl implements SystemManager {
         logger.info("Afegint usuari amb id=" + idUser);
         this.users.put(idUser, new User(idUser));
     }
-
     public void clear() {
         this.planes.clear();
         this.flights.clear();
@@ -172,5 +171,15 @@ public class SystemManagerImpl implements SystemManager {
     public int usersSize() {
         return this.users.size();
     }
+    public List<User> getUsers(){
+        return new ArrayList<>(this.users.values());
+    }
+    public List<Flight> getFlights(){
+        return new ArrayList<>(this.flights.values());
+    }
+    public List<Plane> getPlanes(){
+        return new ArrayList<>(this.planes.values());
+    }
+
 
 }

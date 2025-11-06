@@ -6,6 +6,8 @@ public class Plane {
     String model;
     String company;
 
+    public Plane(){}
+
     public Plane(String id, String model, String company) {
         this.id = id;
         this.model = model;

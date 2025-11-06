@@ -85,6 +85,27 @@ public class SystemManagerTest {
     }
 
     @Test
+    public void testGetUsers(){
+        List<User> users=systemManager.getUsers();
+        Assert.assertEquals(2, users.size());
+        Assert.assertEquals("U1", users.get(0).getId());
+    }
+
+    @Test
+    public void testGetFlights(){
+        List<Flight> flights=systemManager.getFlights();
+        Assert.assertEquals(2, flights.size());
+        Assert.assertEquals("F1", flights.get(0).getId());
+    }
+
+    @Test
+    public void testGetPlanes(){
+        List<Plane> planes=systemManager.getPlanes();
+        Assert.assertEquals(2, planes.size());
+        Assert.assertEquals("P1", planes.get(0).getId());
+    }
+
+    @Test
     public void testClear() {
         systemManager.clear();
         SystemManagerImpl impl = (SystemManagerImpl) systemManager;

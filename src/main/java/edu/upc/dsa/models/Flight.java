@@ -12,6 +12,8 @@ public class Flight {
     Plane plane;
     Stack<Suitcase> suitcases;
 
+    public Flight(){}
+
     public Flight(String id, String origin, String destination, float timeDep, float timeArr) {
         this.id = id;
         this.origin = origin;

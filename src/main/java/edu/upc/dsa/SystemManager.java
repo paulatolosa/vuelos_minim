@@ -1,6 +1,9 @@
 package edu.upc.dsa;
 
+import edu.upc.dsa.models.Flight;
+import edu.upc.dsa.models.Plane;
 import edu.upc.dsa.models.Suitcase;
+import edu.upc.dsa.models.User;
 
 import java.util.List;
 
@@ -17,6 +20,8 @@ public interface SystemManager {
 
     //metodes pel REST API
     public int usersSize();
-
+    public List<User> getUsers();
+    public List<Flight> getFlights();
+    public List<Plane> getPlanes();
 
 }
